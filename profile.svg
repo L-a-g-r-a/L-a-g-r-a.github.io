@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" role="img" aria-labelledby="title desc">
+  <title id="title">Profile avatar</title>
+  <desc id="desc">A clean geometric avatar placeholder for a personal website.</desc>
+  <rect width="640" height="640" fill="#f4f1e8"/>
+  <circle cx="320" cy="240" r="122" fill="#2c6b73"/>
+  <path d="M132 598c20-128 94-205 188-205s168 77 188 205H132z" fill="#d85c3f"/>
+  <circle cx="270" cy="226" r="16" fill="#fff8ed"/>
+  <circle cx="370" cy="226" r="16" fill="#fff8ed"/>
+  <path d="M270 296c34 28 66 28 100 0" fill="none" stroke="#fff8ed" stroke-width="18" stroke-linecap="round"/>
+  <path d="M178 166c66-112 218-134 313-38 34 34 56 78 63 127-60-52-134-80-220-80-59 0-111 13-156 39z" fill="#243b53"/>
+  <path d="M112 108l84 23-61 62z" fill="#e0a458"/>
+  <path d="M501 80l52 73-88 13z" fill="#7b9e87"/>
+</svg>
